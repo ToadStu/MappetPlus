@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "mappetaddon",
+    "name": "Mappet+",
+    "description": "Addon for Mappet",
+    "version": "testbuild",
+    "authorList": ["ToadS"],
+    "logoFile": ""
+  }
+]
