@@ -1,0 +1,28 @@
+mappetaddon.config.title=Mappet+
+
+mappetaddon.config.autocomplete.title=Autocomplete
+mappetaddon.config.autocomplete.enable_autocomplete=Enable Autocomplete
+mappetaddon.config.comments.autocomplete.enable_autocomplete=This feature allows for the display of hints while coding; if disabled, they will not be shown.
+mappetaddon.config.autocomplete.tooltip=
+
+mappetaddon.config.animations.title=Animations
+mappetaddon.config.animations.tooltip=The smaller the value, the slower the animation; the larger the value, the faster it is. 0 = disabled
+mappetaddon.config.animations.animate_dashboard=Dashboard
+mappetaddon.config.comments.animations.animate_dashboard=Animation speed of the left panel
+mappetaddon.config.animations.animate_folder_list=Folder list
+mappetaddon.config.comments.animations.animate_folder_list=Animation speed for the file list on the right
+mappetaddon.config.animations.animate_label_list=Label List
+mappetaddon.config.comments.animations.animate_label_list=Animation speed in the Global triggers list
+
+mappetaddon.config.hints.title=Parameter Name Hints
+mappetaddon.config.hints.tooltip=Small labels with parameter names shown before the arguments of method calls in the script editor.
+mappetaddon.config.hints.enable_hints=Enable hints
+mappetaddon.config.comments.hints.enable_hints=Shows the name of each parameter before the argument in method calls; if disabled, the labels are hidden.
+mappetaddon.config.hints.animate_hints=Animate hints
+mappetaddon.config.comments.hints.animate_hints=The labels slide in from the left and fade in when a script is opened, when a code block is unfolded, or when a new argument is typed.
+mappetaddon.config.hints.hints_text_color=Text color
+mappetaddon.config.comments.hints.hints_text_color=Color of the parameter name text.
+mappetaddon.config.hints.hints_background_color=Background color
+mappetaddon.config.comments.hints.hints_background_color=Color of the box behind the parameter name.
+mappetaddon.config.hints.hints_background_opacity=Background opacity
+mappetaddon.config.comments.hints.hints_background_opacity=Opacity of the box behind the parameter name in percent: 0 = invisible, 100 = solid.

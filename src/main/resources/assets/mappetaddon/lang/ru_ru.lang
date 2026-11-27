@@ -1,0 +1,28 @@
+mappetaddon.config.title=Маппет+
+
+mappetaddon.config.autocomplete.title=Автодополнение
+mappetaddon.config.autocomplete.enable_autocomplete=Включить автодополнение
+mappetaddon.config.comments.autocomplete.enable_autocomplete=Показывает подсказки во время написания кода; если выключено, подсказки не отображаются.
+mappetaddon.config.autocomplete.tooltip=
+
+mappetaddon.config.animations.title=Анимации
+mappetaddon.config.animations.tooltip=Чем меньше значение, тем медленнее анимация; чем больше, тем быстрее. 0 = выключено
+mappetaddon.config.animations.animate_dashboard=Панель
+mappetaddon.config.comments.animations.animate_dashboard=Скорость анимации левой панели
+mappetaddon.config.animations.animate_folder_list=Список папок
+mappetaddon.config.comments.animations.animate_folder_list=Скорость анимации списка файлов справа
+mappetaddon.config.animations.animate_label_list=Список меток
+mappetaddon.config.comments.animations.animate_label_list=Скорость анимации в списке глобальных триггеров
+
+mappetaddon.config.hints.title=Подсказки имён параметров
+mappetaddon.config.hints.tooltip=Небольшие надписи с именами параметров перед аргументами вызовов методов в редакторе скриптов.
+mappetaddon.config.hints.enable_hints=Включить подсказки
+mappetaddon.config.comments.hints.enable_hints=Показывает имя каждого параметра перед аргументом в вызовах методов; если выключено, надписи скрыты.
+mappetaddon.config.hints.animate_hints=Анимация подсказок
+mappetaddon.config.comments.hints.animate_hints=Надписи выезжают слева и плавно проявляются при открытии скрипта, разворачивании блока кода и появлении нового аргумента.
+mappetaddon.config.hints.hints_text_color=Цвет текста
+mappetaddon.config.comments.hints.hints_text_color=Цвет текста с именем параметра.
+mappetaddon.config.hints.hints_background_color=Цвет фона
+mappetaddon.config.comments.hints.hints_background_color=Цвет плашки за именем параметра.
+mappetaddon.config.hints.hints_background_opacity=Непрозрачность фона
+mappetaddon.config.comments.hints.hints_background_opacity=Непрозрачность плашки за именем параметра в процентах: 0 = невидима, 100 = сплошная.
